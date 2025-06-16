@@ -2,7 +2,7 @@
 
 Print["Mathematica package dedicated to investigation of Nash equilibria existence in quantum extended games based on EWL scheme. \nThe package offers various functions to support a user to examine these extensions in more detail."];
 Print["Package based on the mathematical concept and formulas covered in the following publications: \n \!\(\*TemplateBox[{RowBox[{RowBox[{\"Permissible\", \" \", \"extensions\", \" \", \"of\", \" \", \"classical\", \" \", \"to\", \" \", \"quantum\", \" \", \"games\", \" \", \"combining\"}], RowBox[{\"three\", \" \", \"strategies\"}]}], {URL[\"https://arxiv.org/pdf/2404.06196\"], None}, \"https://arxiv.org/pdf/2404.06196\", \"HyperlinkActionRecycled\", {\"HyperlinkActive\"}, BaseStyle -> {\"Hyperlink\"}, HyperlinkAction -> \"Recycled\"},\n\"HyperlinkTemplate\"]\) and \n \!\(\*TemplateBox[{RowBox[{RowBox[{\"Permissible\", \" \", \"four\"}], \"-\", RowBox[{\"strategy\", \" \", \"quantum\", \" \", \"extensions\", \" \", \"of\", \" \", \"classical\", \" \", \"games\"}]}], {URL[\"https://arxiv.org/pdf/2405.07380\"], None}, \"https://arxiv.org/pdf/2405.07380\", \"HyperlinkActionRecycled\", {\"HyperlinkActive\"}, BaseStyle -> {\"Hyperlink\"}, HyperlinkAction -> \"Recycled\"},\n\"HyperlinkTemplate\"]\)"]
-Print["Name: Quantum Extension Game Package"];
+Print["Name: Quantum Extension Game Solver"];
 Print["by Krzysztof Grzanka, Piotr Fr\:0105ckiewicz, Anna Gorczyca-Goraj, Marek Szopa"];
 Print["Please send bug reports, suggestions, questions, etc. to Krzysztof Grzanka, krzysztof.grzanka@uekat.pl"]
 
