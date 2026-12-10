@@ -268,7 +268,7 @@ If[matrix[[i,j,2]]== Max[matrix[[i,;;,2]]]&&matrix[[i,j,1]]== Max[matrix[[;;,j,1
 mat2[[i,j]]=Style[Highlighted[mat2[[i,j]],Background->LightBlue,Frame->True,FrameStyle->Black],Bold];,{},{}]]];Return[NEmatrix=TraditionalForm@mat2];,Message[Input::FindPureNE,matrix]];]
 
 
-RangeFindPureNE[matrix_,list_]:=DynamicModule[{xmin,xmax,mat},
+RangeFindPureNE[matrix_,list_]:=DynamicModule[{xmin,xmax,mat,x},
 x=list[[1]];
 xmin=list[[2]];
 xmax=list[[3]];
@@ -295,7 +295,7 @@ Highlighted[List[Highlighted[List[a___],b___]],c___]->Highlighted[a,Background->
 ,Message[Input::Maximin,matrix],Message[Input::Maximin,matrix]]]
 
 
-RangeMaximin[matrix_,list_]:=DynamicModule[{xmin,xmax,mat},
+RangeMaximin[matrix_,list_]:=DynamicModule[{xmin,xmax,mat,x},
 x=list[[1]];
 xmin=list[[2]];
 xmax=list[[3]];
@@ -331,7 +331,7 @@ Do[{difc=columnp[[i]]-columnp[[j]];
 Return[DomMat];,Message[Input::DominatedStrategies,matrix]];]
 
 
-RangeDomStrat[matrix_,list_]:=DynamicModule[{xmin,xmax,mat},
+RangeDomStrat[matrix_,list_]:=DynamicModule[{xmin,xmax,mat,x},
 x=list[[1]];
 xmin=list[[2]];
 xmax=list[[3]];
